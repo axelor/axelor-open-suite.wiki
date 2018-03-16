@@ -20,10 +20,10 @@ Juste pour mémoire (commandes sous Linux) :
 
 **Note** : pour simplifier le processus, il est recommandé d'avoir un compte github et d'y avoir configuré sa [clé SSH](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
-* Ouvrir un shell (si vous êtes sous Windows et avez installé la distribution git for Windows, vous devriez pouvoir faire un clic droit dans un dossier puis « Git Bash Here » ;
-* Cloner les sources : `git clone git@github.com:axelor/abs-webapp.git` (ou, si vous n'avez pas de compte GitHub : `git clone https://github.com/axelor/abs-webapp.git` ;
+* Ouvrir un shell (si vous êtes sous Windows et avez installé la distribution git for Windows, vous devriez pouvoir faire un clic droit dans un dossier puis « Git Bash Here ») ;
+* Cloner les sources : `git clone git@github.com:axelor/abs-webapp.git` ou, si vous n'avez pas de compte GitHub, `git clone https://github.com/axelor/abs-webapp.git` ;
 * Accéder au répertoire nouvellement créé : `cd abs-webapp` ;
-* Basculer sur la branche qui vous intéresse (au moment de la rédaction de cette page, la version 5 correspond à la branche `wip` : `git checkout wip` ;
+* Basculer sur la branche qui vous intéresse (au moment de la rédaction de cette page, la version 5 correspond à la branche `wip`) : `git checkout wip` ;
 * _uniquement si vous n'avez pas de compte GitHub_ (ou pas de clé SSH configurée), éditer le fichier `.gitmodules` pour remplacer les `git@github.com:` en `https://github.com/` ;
 * Initialiser les modules : `git submodule init` ;
 * Récupérer les sources des modules (plus long que le clone initial, c'est normal) : `git submodule update` ;
@@ -58,4 +58,4 @@ Si vous vous contentez de suivre les mises à jour de la branche, vous pouvez ex
 * `git submodule foreach git pull -r --autostash`
 * `./gradlew war`
 
-Arrêtez tomcat (facultatif) et copiez le war par dessus l'ancien, redémarrez tomcat pour mettre à jour la base (attention, il peut arriver qu'il faille mettre à jour des valeurs à la main sur la version de développement). Vous devrez également **rafraîchir les vues** après le redémarrage en cliquant sur l'icône ![Tout restaurer](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/16/undo.png)
+Arrêtez tomcat (facultatif) et copiez le war par dessus l'ancien, redémarrez tomcat pour mettre à jour la base (attention, il peut arriver qu'il faille mettre à jour des valeurs à la main sur la version de développement). Vous devrez également **rafraîchir les vues** après le redémarrage en cliquant sur l'icône ![Tout restaurer](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/16/undo.png) dans la rubrique Administration » Gestion des Vues » Les Vues.
